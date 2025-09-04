@@ -1,0 +1,8 @@
+C:\Users\edamo\source\repos\27\29\bin\Debug\29.exe.config
+C:\Users\edamo\source\repos\27\29\bin\Debug\29.exe
+C:\Users\edamo\source\repos\27\29\bin\Debug\29.pdb
+C:\Users\edamo\source\repos\27\29\obj\Debug\29.csproj.AssemblyReference.cache
+C:\Users\edamo\source\repos\27\29\obj\Debug\29.csproj.CoreCompileInputs.cache
+C:\Users\edamo\source\repos\27\29\obj\Debug\29.exe
+C:\Users\edamo\source\repos\27\29\obj\Debug\29.pdb
+C:\Users\edamo\source\repos\27\29\obj\Debug\29.exe.config
